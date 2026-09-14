@@ -1,0 +1,2 @@
+# -thread_safe_memory_pool
+一个基于线程安全的内存池小项目仅为个人学习使用
